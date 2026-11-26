@@ -1,0 +1,1 @@
+# Predicting-Oral-Temperature-from-Infrared-Thermography
